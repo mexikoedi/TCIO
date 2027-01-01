@@ -12,6 +12,6 @@ Extract the downloaded ZIP file and then open the program by opening the .exe fi
 
 Feel free to add pull requests or issues because I am still learning.
 
-© 2023-2026 mexikoedi 
+© 2023-2027 mexikoedi 
 
 All rights reserved.
